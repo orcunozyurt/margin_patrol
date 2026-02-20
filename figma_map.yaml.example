@@ -1,0 +1,12 @@
+# figma_map.yaml
+figma_file_key: "SCdVeliRVQFDds1RPvnmEq"  # the hash in the Figma URL
+
+screens:
+  - name: home_screen
+    figma_node_id: "1:2"
+    route: "/"
+    viewport: { width: 430, height: 932 }
+
+    #exclusion_zones:
+    #  - { x: 16, y: 120, w: 56, h: 56 }   # avatar
+    #  - { x: 80, y: 130, w: 180, h: 20 }  # user name
